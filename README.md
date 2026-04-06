@@ -1,6 +1,5 @@
 # 🎯 Lead Scoring Tool
 
-A minimal AI-powered lead scoring web app built for the Tophawks AI Internship assignment.
 
 Enter a lead's details and instantly get a **Conversion Probability Score (0–100)** with an actionable sales recommendation.
 
