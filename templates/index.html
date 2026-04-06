@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead Scorer — Tophawks</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <h1> Lead Scoring Tool</h1>
+    <p class="subtitle">Fill in lead details to get a conversion probability score</p>
+
+    <form id="leadForm">
+
+      <div class="row">
+        <div class="field">
+          <label>Industry</label>
+          <select name="industry">
+            <option value="SaaS">SaaS</option>
+            <option value="Finance">Finance</option>
+            <option value="Healthcare">Healthcare</option>
+            <option value="Retail">Retail</option>
+            <option value="Education">Education</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Company Size</label>
+          <select name="company_size">
+            <option value="Enterprise">Enterprise</option>
+            <option value="Mid-Market">Mid-Market</option>
+            <option value="SMB">SMB</option>
+            <option value="Startup">Startup</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Website Visits</label>
+          <input type="number" name="website_visits" value="20" min="0" />
+        </div>
+
+        <div class="field">
+          <label>Pricing Page Visits</label>
+          <input type="number" name="pricing_page_visits" value="2" min="0" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label>Emails Opened</label>
+          <input type="number" name="emails_opened" value="3" min="0" />
+        </div>
+
+        <div class="field">
+          <label>Days Since Last Contact</label>
+          <input type="number" name="days_since_last_contact" value="5" min="0" />
+        </div>
+      </div>
+
+      <div class="field checkbox-field">
+        <label>
+          <input type="checkbox" name="demo_requested" />
+          Demo Requested?
+        </label>
+      </div>
+
+      <button type="submit">Score This Lead →</button>
+
+    </form>
+
+    <div id="result" class="result hidden">
+      <div class="score-circle" id="scoreCircle">
+        <span id="scoreValue">0</span>
+      </div>
+      <div class="result-details">
+        <div class="label" id="labelText"></div>
+        <div class="action" id="actionText"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+
+</html>
